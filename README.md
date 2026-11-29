@@ -32,7 +32,7 @@ Número de páginas.</p>
 
 <h2>Datos que Procesa:</h2>
 
-<p>* Instancia objetos de la clase `Libros` con la información ingresada para cada ejemplar.<br> 
+<p>Instancia objetos de la clase `Libros` con la información ingresada para cada ejemplar.<br> 
   
 Almacena los 5 objetos dentro de un arreglo de objetos.<br>
 
@@ -42,7 +42,7 @@ Prepara la información de los libros para mostrarla en pantalla y guardarla en 
 
 <h2>Datos de Salida:</h2>
 
-<p>En pantalla: muestra los datos de los 5 libros, cada uno con su letrero indicando `Libro 1`, `Libro 2`, etc.<br>
+<p>En pantalla: muestra los datos de los 5 libros, cada uno con su letrero indicando Libro 1, Libro 2, etc.<br>
   
 En disco: guarda los datos registrados en un archivo de texto[cite: 1].</p> 
 
