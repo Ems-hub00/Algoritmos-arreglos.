@@ -48,3 +48,13 @@ En disco: guarda los datos registrados en un archivo de texto[cite: 1].</p>
 
 <h2>Capturas:</h2>
 
+<p>Captura de datos:
+
+
+Donde se guarda el archivo de los libros:
+
+
+Captura de ruta:
+
+
+</p>
