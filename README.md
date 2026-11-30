@@ -52,6 +52,7 @@ En disco: guarda los datos registrados en un archivo de texto[cite: 1].</p>
 
 
 Donde se guarda el archivo de los libros:
+<img width="1416" height="390" alt="Archivo de libro" src="https://github.com/user-attachments/assets/62aaebcf-973e-4062-8456-5a54c42d6988" />
 
 
 Captura de ruta:
