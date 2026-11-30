@@ -49,7 +49,6 @@ En disco: guarda los datos registrados en un archivo de texto[cite: 1].</p>
 <h2>Capturas:</h2>
 
 <p>Captura de datos:
-
 <img width="665" height="526" alt="IMG-20261129-WA0021" src="https://github.com/user-attachments/assets/ee445848-b84c-470f-bf54-f1b2c4afbea0" />
 
 Donde se guarda el archivo de los libros:
