@@ -56,6 +56,8 @@ Donde se guarda el archivo de los libros:
 
 
 Captura de ruta:
+<img width="1018" height="973" alt="WhatsApp Image 2026-11-29 at 7 40 44 PM" src="https://github.com/user-attachments/assets/d53c226a-8543-452f-9095-936781c6804e" />
+
 
 
 </p>
