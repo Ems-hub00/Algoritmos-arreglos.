@@ -48,15 +48,15 @@ En disco: guarda los datos registrados en un archivo de texto[cite: 1].</p>
 
 <h2>Capturas:</h2>
 
-<p>Captura de datos:
+<p>Captura de datos:<br>
 
 <img width="665" height="526" alt="image" src="https://github.com/user-attachments/assets/338c8e9f-17d4-48e7-a99b-0ca1a67db27f" />
 
-Donde se guarda el archivo de los libros:
+Donde se guarda el archivo de los libros:<br>
 <img width="1416" height="390" alt="Archivo de libro" src="https://github.com/user-attachments/assets/62aaebcf-973e-4062-8456-5a54c42d6988" />
 
 
-Captura de ruta:
+Captura de ruta:<br>
 <img width="1018" height="973" alt="WhatsApp Image 2026-11-29 at 7 40 44 PM" src="https://github.com/user-attachments/assets/d53c226a-8543-452f-9095-936781c6804e" />
 
 
